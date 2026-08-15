@@ -1,0 +1,6 @@
+{
+  "name": "PDF Password Remover",
+  "description": "Remove passwords from PDF files locally in your browser. Decrypt, preview, rotate, reorder, and download unlocked PDFs securely with zero server uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
